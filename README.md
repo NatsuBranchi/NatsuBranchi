@@ -1,16 +1,13 @@
-## Hi there 👋
+# Nicolò Branchini
 
-<!--
-**NatsuBranchi/NatsuBranchi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Creative Technologist · Customer Operations & AI Automation**
 
-Here are some ideas to get you started:
+I build practical tools for customer support, reporting, and digital production. I focus on the handoff between a workflow and the person who has to trust its result.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- **Customer operations** — prototyped a support workflow that keeps booking with an external provider and passes exceptions to an operator with context.
+- **Reporting** — build reproducible reports from structured data, with validation that rejects bad input before it becomes a decision.
+- **Creative production** — compose HTML5 ads for different formats and test the exported files in a browser. One local comparison reduced time to a readable CTA from 3.0 to 1.4 seconds.
+
+I work across process design, prototyping, and hands-on QA. My examples distinguish local tests and synthetic data from production results.
