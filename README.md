@@ -4,6 +4,7 @@
 
 I turn customer-operations problems into prototypes with clear rules for what can be automated, what needs a person, and how to verify the difference.
 
+- **[Support Handoff Case Study](https://github.com/NatsuBranchi/support-handoff-case-study)** — start here. See a mixed customer request reach a human with the original message and a clear reason. Eight reproducible policy scenarios with fictional data and simulated classifier outputs; no live integration.
 - **[Reporting & Analysis Workflow](https://github.com/NatsuBranchi/reporting-analysis-workflow)** — run a Python workflow from fictional support and inventory inputs to a decision-ready report. Includes tests that prove invalid data is rejected.
 - **[HTML5 Banner Workflow](https://github.com/NatsuBranchi/html5-banner-workflow)** — watch an actual browser-recorded creative and see how I turned a late call to action into a measurable acceptance criterion.
 - **[The Archive](https://github.com/NatsuBranchi/the-archive-case-study)** — see how a fictional museum goes from a gallery page to a labeled, exploded view of a clock. Visual case study, not a live site.
