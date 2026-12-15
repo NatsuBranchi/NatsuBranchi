@@ -1,17 +1,17 @@
 # Nicolò Branchini
 
-**Creative Technologist · Customer Operations & AI Automation**
+**AI Workflow Prototyping · Customer Operations**
 
-I build practical tools for customer support, reporting, and digital production. I focus on the handoff between a workflow and the person who has to trust its result.
+I turn customer-operations problems into prototypes with clear rules for what can be automated, what needs a person, and how to verify the difference.
 
-## Selected work
+- **[Reporting & Analysis Workflow](https://github.com/NatsuBranchi/reporting-analysis-workflow)** — run a Python workflow from fictional support and inventory inputs to a decision-ready report. Includes tests that prove invalid data is rejected.
+- **[HTML5 Banner Workflow](https://github.com/NatsuBranchi/html5-banner-workflow)** — watch an actual browser-recorded creative and see how I turned a late call to action into a measurable acceptance criterion.
+- **[The Archive](https://github.com/NatsuBranchi/the-archive-case-study)** — see how a fictional museum goes from a gallery page to a labeled, exploded view of a clock. Visual case study, not a live site.
 
-- **Customer operations** — prototyped a support workflow that keeps booking with an external provider and passes exceptions to an operator with context.
-- **[Reporting & Analysis Workflow](https://github.com/NatsuBranchi/reporting-analysis-workflow)** — build reproducible reports from structured data, with validation that rejects bad input before it becomes a decision.
-- **[HTML5 Banner Workflow](https://github.com/NatsuBranchi/html5-banner-workflow)** — browser-recorded creative and timing QA. In a separate local comparison, time to a readable CTA fell from 3.0 to 1.4 seconds.
+## What I contribute
 
-- **[The Archive](https://github.com/NatsuBranchi/the-archive-case-study)** — visual case study of an interactive museum concept, from exhibition storytelling to an exploded object view.
+I define the workflow, its exceptions, and the acceptance tests. I use Claude Code and Codex to prototype and iterate, then verify the output against the original requirement. I separate what passed in a local test from anything that would need validation with real users.
 
-## How I work with AI
+My customer-facing experience informs the problems I choose: give people a clear next step, keep the original context when escalating, and never present an unverified outcome as confirmed.
 
-I use Claude Code and Codex for scoped prototypes and implementation. I define what should pass, review the output against the original requirements, and record what the tests did and did not verify. My examples distinguish local tests and synthetic data from production results.
+**Interested in:** junior AI automation, workflow prototyping, and customer operations roles.
