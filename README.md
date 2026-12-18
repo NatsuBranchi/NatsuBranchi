@@ -1,18 +1,14 @@
 # Nicolò Branchini
 
-**AI Workflow Prototyping · Customer Operations**
+**Interactive websites, AI workflows and digital prototypes.**
 
-I turn customer-operations problems into prototypes with clear rules for what can be automated, what needs a person, and how to verify the difference.
+I build prototypes around decisions people can inspect: when automation should hand off to a person, when a report should reject suspect input, and when motion makes an interface easier to understand.
 
-- **[Support Handoff Case Study](https://github.com/NatsuBranchi/support-handoff-case-study)** — start here. See a mixed customer request reach a human with the original message and a clear reason. [32-second walkthrough](https://github.com/NatsuBranchi/support-handoff-case-study/blob/main/media/support-handoff-demo.mp4) and eight reproducible policy scenarios with fictional data and simulated classifier outputs; no live integration.
-- **[Reporting & Analysis Workflow](https://github.com/NatsuBranchi/reporting-analysis-workflow)** — run a Python workflow from fictional support and inventory inputs to a decision-ready report. Includes tests that prove invalid data is rejected.
-- **[HTML5 Banner Workflow](https://github.com/NatsuBranchi/html5-banner-workflow)** — watch an actual browser-recorded creative and see how I turned a late call to action into a measurable acceptance criterion.
-- **[The Archive](https://github.com/NatsuBranchi/the-archive-case-study)** — see how a fictional museum goes from a gallery page to a labeled, exploded view of a clock. Visual case study, not a live site.
+| Project | Start with this proof |
+| --- | --- |
+| [Support Handoff](https://github.com/NatsuBranchi/support-handoff-case-study) | Run the Python routing policy on eight fictional cases. Compare booking guidance with a mixed request that reaches a human unchanged. |
+| [Reporting & Analysis](https://github.com/NatsuBranchi/reporting-analysis-workflow) | Run two sample CSVs through the report and see tests reject a duplicate ticket and negative inventory. |
+| [HTML5 Banner Workflow](https://github.com/NatsuBranchi/html5-banner-workflow) | Open an offline banner in three sizes, verify the exported archives, and read a separate CTA timing case. |
+| [The Archive](https://github.com/NatsuBranchi/the-archive-case-study) | Follow the design from a fictional museum exhibition to a labeled, exploded view of a clock. |
 
-## What I contribute
-
-I define the workflow, its exceptions, and the acceptance tests. I use Claude Code and Codex to prototype and iterate, then verify the output against the original requirement. I separate what passed in a local test from anything that would need validation with real users.
-
-My customer-facing experience informs the problems I choose: give people a clear next step, keep the original context when escalating, and never present an unverified outcome as confirmed.
-
-**Interested in:** junior AI automation, workflow prototyping, and customer operations roles.
+I bring a customer-operations perspective to my projects. I define what should happen when a workflow cannot finish, use tools such as Claude Code and Codex to prototype, and keep the result, the evidence and its limits together. The public examples use fictional data and do not claim client results.
